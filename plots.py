@@ -14,7 +14,7 @@ def analyze_and_plot(github_data, tiobe_data):
     comparison = comparison.sort_values(by="GitHub", ascending=False).head(10)
 
     plt.figure(figsize=(12, 6))
-    comparison.plot(kind="bar", width=0.8, color=['#2dba4e', '#f28e2b'], ax=plt.gca())
+    comparison.plot(kind="bar", width=0.8, color=['blue', 'red'], ax=plt.gca())
     
     plt.title("Popularity (Last Month): GitHub vs TIOBE Index")
     plt.ylabel("Percentage (%)")
