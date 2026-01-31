@@ -22,4 +22,6 @@ def analyze_and_plot(github_data, tiobe_data):
     plt.xticks(rotation=45)
     plt.grid(axis='y', linestyle='--', alpha=0.7)
     plt.tight_layout()
+    plt.savefig("github_vs_tiobe_popularity.png", bbox_inches='tight')
+    print("Wykres został zapisany do pliku: github_vs_tiobe_popularity.png")
     plt.show()

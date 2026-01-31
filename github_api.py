@@ -44,4 +44,4 @@ def get_github_data(start_date, end_date, max_repos):
 
     df = pd.DataFrame(languages, columns=["Language"])
     counts = df["Language"].value_counts(normalize=True) * 100
-    return counts.head(20)
+    return counts.head(10)
